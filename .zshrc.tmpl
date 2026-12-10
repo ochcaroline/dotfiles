@@ -1,0 +1,9 @@
+autoload -U +X bashcompinit && bashcompinit
+autoload -U +X compinit && compinit
+
+eval "$(starship init zsh)"
+eval "\$(mise activate zsh)"
+
+for f in ~/.zshrc.d/*.zsh(N); do source "$f"; done
+
+test -z "$TMUX" && (tmux attach || tmux new-session)

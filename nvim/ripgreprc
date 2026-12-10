@@ -1,0 +1,8 @@
+--hidden
+--glob=!.git
+--glob=!node_modules
+--glob=!venv
+--glob=!.venv
+--glob=!go.mod
+--glob=!go.sum
+--glob=!.env

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "github-copilot/gpt-5.6-luna",
+  "snapshots": false,
+  "lsp": true,
+  "tools": {
+    "question": false
+  },
+  "instructions": ["~/.claude/CLAUDE.md"],
+  "plugin": ["@dietrichgebert/ponytail"],
+  "skills": {
+    "paths": [
+      "{{ .Home }}/opencode/skills",
+      "{{ .Home }}/.cache/opencode/packages/@dietrichgebert/ponytail@latest/node_modules/@dietrichgebert/ponytail/skills"
+    ]
+  },
+  "plugins": [
+    "@dietrichgebert/ponytail"
+  ]
+}

@@ -1,0 +1,30 @@
+k9s:
+  liveViewAutoRefresh: false
+  screenDumpDir: {{ .Home }}/Library/Application Support/k9s/screen-dumps
+  refreshRate: 2
+  maxConnRetry: 5
+  readOnly: false
+  noExitOnCtrlC: false
+  ui:
+    enableMouse: false
+    headless: false
+    logoless: true
+    crumbsless: false
+    reactive: false
+    noIcons: false
+    defaultsToFullScreen: true
+  skipLatestRevCheck: false
+  disablePodCounting: false
+  logger:
+    tail: 100
+    buffer: 5000
+    sinceSeconds: -1
+    textWrap: false
+    showTime: false
+  thresholds:
+    cpu:
+      critical: 90
+      warn: 70
+    memory:
+      critical: 90
+      warn: 70

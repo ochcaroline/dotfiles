@@ -1,0 +1,82 @@
+{
+  "pickerShortcut": {
+    "key": "space",
+    "modifiers": ["option"]
+  },
+  "actions": {
+    "Obsidian": {
+      "path": "/Applications/Obsidian.app",
+      "shortcut": "cmd+alt+3",
+      "type": "application"
+    },
+    "xd": {
+      "type": "application",
+      "shortcut": "cmd+alt+x",
+      "path": "{{ .Home }}/source/priv/xdxd/build/bin/xD.app"
+    },
+    "Spotify": {
+      "type": "application",
+      "shortcut": "cmd+alt+5",
+      "path": "/Applications/Spotify.app"
+    },
+    "DataGrip": {
+      "type": "application",
+      "shortcut": "cmd+alt+8",
+      "path": "/Applications/DataGrip.app"
+    },
+    "Wallpaper": {
+      "type": "wallpaper"
+    },
+    "Microsoft Outlook": {
+      "type": "application",
+      "shortcut": "cmd+alt+0",
+      "path": "/Applications/Microsoft Outlook.app"
+    },
+    "Microsoft Teams": {
+      "type": "application",
+      "shortcut": "cmd+alt+9",
+      "path": "/Applications/Microsoft Teams.app"
+    },
+    "Freelens": {
+      "type": "application",
+      "shortcut": "cmd+alt+f",
+      "path": "/Applications/Freelens.app"
+    },
+    "Messages": {
+      "type": "application",
+      "shortcut": "cmd+alt+m",
+      "path": "/System/Applications/Messages.app"
+    },
+    "Zen": {
+      "type": "application",
+      "shortcut": "cmd+alt+2",
+      "path": "/Applications/Zen.app"
+    },
+    "Ghostty": {
+      "type": "application",
+      "shortcut": "cmd+alt+1",
+      "path": "/Applications/Ghostty.app"
+    },
+    "Helium": {
+      "path": "/Applications/Helium.app",
+      "shortcut": "cmd+alt+h",
+      "type": "application"
+    },
+    "NerdyTODO": {
+      "path": "~/Applications/NerdyTodo.app",
+      "shortcut": "cmd+alt+t",
+      "type": "application"
+    },
+    "Bruno": {
+      "path": "/Applications/Bruno.app",
+      "shortcut": "cmd+alt+4",
+      "type": "application"
+    },
+    "PowerPoint": {
+      "type": "application",
+      "shortcut": "cmd+alt+p",
+      "path": "/Applications/Microsoft PowerPoint.app"
+    }
+  },
+  "windowGap": 4
+}

@@ -1,0 +1,11 @@
+alias pull="git pull"
+alias push="git push"
+alias pushf="git push -f"
+alias branch="git checkout"
+alias branchn="git checkout -b"
+alias main="git checkout main && git pull"
+alias gr2="git rebase -i HEAD~2"
+alias gr3="git rebase -i HEAD~3"
+alias gr5="git rebase -i HEAD~5"
+alias gr10="git rebase -i HEAD~10"
+alias yeet-merged='git branch --merged | grep -Ev "(^\*|^\+|master|main|dev)" | xargs --no-run-if-empty git branch -d'
